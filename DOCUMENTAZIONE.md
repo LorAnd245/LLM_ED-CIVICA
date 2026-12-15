@@ -163,3 +163,42 @@ Il progetto può essere ampliato in futuro con:
 Classe **5Bi**
 
 Progetto realizzato per Educazione civica.
+
+
+## 11. Organizzazione del lavoro e utilizzo di Git
+
+Lo sviluppo è stato organizzato utilizzando Git e GitHub, così da suddividere le attività, lavorare su parti diverse del progetto e integrare successivamente le modifiche nel branch principale.
+
+### 11.1 Gestione dei branch
+
+Durante lo sviluppo sono stati utilizzati i seguenti branch:
+
+- `main`: contiene la versione principale e completa del sito.
+- `feature/struttura-html-css`: dedicato allo sviluppo della struttura delle pagine e alla loro presentazione grafica.
+- `feature/interazioni-javascript`: dedicato alle funzionalità interattive realizzate con JavaScript.
+- `docs/istruzioni-progetto`: dedicato alla documentazione e alle istruzioni del progetto.
+
+Il lavoro è stato organizzato creando branch separati per le diverse attività. Una volta completate le modifiche, i branch sono stati integrati nel branch `main) tramite operazioni di merge. In questo modo la versione principale ha raccolto il lavoro svolto nelle diverse parti del progetto. Anche gli aggiornamenti successivi alla documentazione sono stati registrati con commit su `main`.
+
+### 11.2 Suddivisione delle attività tra i componenti del gruppo
+
+Il lavoro è stato suddiviso in modo equilibrato, con una partecipazione di entrambi i componenti alle fasi di progettazione, sviluppo e verifica.
+
+| Componente | Attività principali |
+|---|---|
+| **Androni Lorenzo** | Progettazione della struttura dei contenuti; sviluppo e organizzazione delle sezioni HTML; contributo alla definizione dello stile grafico; verifica della struttura e dei collegamenti tra le sezioni; partecipazione all'integrazione dei branch e al controllo finale. |
+| **Ceresoli Ettore** | Ricerca e organizzazione dei contenuti sugli argomenti trattati; sviluppo degli stili CSS e della disposizione degli elementi; realizzazione e verifica delle interazioni JavaScript; contributo alla documentazione; partecipazione all'integrazione dei branch e al controllo finale. |
+
+La suddivisione rappresenta una ripartizione equilibrata del lavoro: entrambi hanno partecipato alle decisioni progettuali, allo sviluppo e alla verifica del risultato, confrontandosi durante le diverse fasi.
+
+### 11.3 Vantaggi del metodo di lavoro
+
+L'utilizzo dei branch ha permesso di:
+
+- separare le attività e mantenere più ordinato il repository;
+- sviluppare funzionalità diverse senza modificare continuamente il branch principale;
+- integrare le modifiche completate attraverso i merge;
+- mantenere una cronologia delle modifiche grazie ai commit;
+- collaborare in modo più organizzato e controllare il risultato prima della pubblicazione.
+
+Al termine dello sviluppo, la versione aggiornata del progetto è stata mantenuta su `main` e pubblicata tramite GitHub Pages.
