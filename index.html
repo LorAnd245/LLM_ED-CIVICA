@@ -1,0 +1,958 @@
+<!doctype html>
+
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+    <title>LLM  AI World</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Literata:opsz,wght@7..72,400;7..72,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Puntini di navigazione (creati da script.js) e contatore di profondità -->
+    <nav  id="dots"></nav>
+    <div id="dm">0 m · Superficie</div>
+    <main id="app">
+      <!-- Parte iniziale: la superficie. Le altre sezioni seguono qui sotto -->
+      <section data-t="Superficie" id="home">
+        <div class="in">
+          <p class="sub">LLM AI World · progetto di educazione civica</p>
+          <h1>Scendi dove nascono le parole delle macchine</h1>
+          <p class="lead">
+            Dall’intelligenza artificiale ai modelli linguistici, fino agli agenti che usano strumenti. Una
+            discesa in sette livelli, senza formule.
+          </p>
+          <p class="down">Scorri per scendere ↓</p>
+          <p class="cr">Realizzato da Ceresoli Ettore e Androni Lorenzo, classe 5Bi</p>
+        </div>
+      </section>
+      <section data-t="Intelligenza Artificiale" id="ia" style="--bg: #aeb9b5; --fg: #16262d; --mu: #35484e">
+        <div class="in">
+          <p class="sub">AI, ML, DL, Generative AI</p>
+          <h2>Le basi dell’intelligenza artificiale</h2>
+          <p class="lead">
+            Prima dei modelli linguistici c’è un’idea semplice: far svolgere alle macchine compiti che di
+            solito richiedono intelligenza umana.
+          </p>
+          <div class="ia1">
+            <svg  class="rings" role="group" viewbox="0 0 360 360">
+              <g  data-group="ring" data-target="ring-0">
+                <circle cx="180" cy="180" fill="#8CA0A0" r="170" stroke="rgba(0,0,0,.25)"></circle>
+                <text fill="#101E25" text-anchor="middle" x="180" y="36">Intelligenza artificiale</text>
+              </g>
+              <g  data-group="ring" data-target="ring-1">
+                <circle cx="180" cy="180" fill="#74A0A5" r="125" stroke="rgba(0,0,0,.25)"></circle>
+                <text fill="#0E1D24" text-anchor="middle" x="180" y="81">Machine Learning</text>
+              </g>
+              <g  data-group="ring" data-target="ring-2">
+                <circle cx="180" cy="180" fill="#7B8FA8" r="82" stroke="rgba(0,0,0,.25)"></circle>
+                <text fill="#0E1A26" text-anchor="middle" x="180" y="124">Deep Learning</text>
+              </g>
+              <g  data-group="ring" data-target="ring-3">
+                <circle cx="180" cy="180" fill="#2D3E46" r="40" stroke="rgba(0,0,0,.25)"></circle>
+                <text fill="#EAF0EE" text-anchor="middle" x="180" y="185">AI generativa</text>
+              </g>
+            </svg>
+            <div class="def">
+              <div class="panel" id="ring-0">
+                <h3>Cos’è l’AI</h3>
+                <p>
+                  Un insieme di tecniche che permettono a un software di riconoscere, decidere o creare
+                  partendo dai dati.
+                </p>
+              </div>
+              <div class="panel" id="ring-1">
+                <h3>Machine Learning</h3>
+                <p>
+                  Invece di programmare ogni regola, si mostrano esempi e il sistema ricava da solo i criteri.
+                </p>
+              </div>
+              <div class="panel" id="ring-2">
+                <h3>Deep Learning</h3>
+                <p>
+                  Machine learning con reti molto profonde, capaci di cogliere schemi complessi in testi,
+                  immagini e suoni.
+                </p>
+              </div>
+              <div class="panel" id="ring-3">
+                <h3>AI generativa</h3>
+                <p>
+                  Sistemi che non si limitano a classificare: producono testi, immagini, musica e codice
+                  nuovi.
+                </p>
+              </div>
+              <p class="hint2">Clicca i cerchi: ognuno è contenuto nel precedente.</p>
+            </div>
+          </div>
+          <h3 class="hh">Evoluzione</h3>
+          <p class="cap">
+            Dalle regole scritte a mano degli anni ’50 ai sistemi che imparano da enormi quantità di esempi.
+          </p>
+          <ol class="tl">
+            <li><b>1956</b>Nasce l’espressione “intelligenza artificiale”</li>
+            <li><b>Anni ’80</b>Sistemi esperti: regole scritte a mano</li>
+            <li><b>Anni ’90</b>Il machine learning impara dai dati</li>
+            <li><b>2012</b>Il deep learning domina il riconoscimento di immagini</li>
+            <li><b>2017</b>Nasce il Transformer</li>
+            <li><b>2022</b>L’AI generativa arriva al grande pubblico</li>
+          </ol>
+          <div class="ia1">
+            <svg  
+              class="net"
+              id="rete"
+              viewbox="0 0 330 200"
+            ></svg>
+            <div>
+              <h3>Reti neurali</h3>
+              <p>
+                Strati di piccole unità matematiche collegate, i cui pesi si regolano durante l’addestramento.
+              </p>
+            </div>
+          </div>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Un filtro antispam non ha una lista di regole fisse. Ha visto milioni di
+              email etichettate e ha imparato a riconoscere ciò che somiglia allo spam.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Le tre sigle si annidano come matrioske: il deep learning è una parte del
+              machine learning, che è una parte dell’AI. Gli LLM nascono nel punto più interno, dove il deep
+              learning incontra il linguaggio.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section data-t="Large Language Models" id="llm" style="--bg: #8ca0a0; --fg: #101e25; --mu: #27393f">
+        <div class="in">
+          <p class="sub">Definizione, token, parametri</p>
+          <h2>Cosa sono i Large Language Models</h2>
+          <p class="lead">
+            Un LLM è un modello addestrato su enormi raccolte di testo per prevedere, parola dopo parola, come
+            continua una frase. Da questa abilità nascono risposte, riassunti e traduzioni.
+          </p>
+          <div class="flow3">
+            <div>
+              <b>Definizione</b>Una rete neurale con miliardi di parametri, specializzata nel linguaggio.
+            </div>
+            <i>→</i>
+            <div>
+              <b>Come funzionano</b>Ricevono un testo e calcolano quale pezzo di testo ha più probabilità di
+              venire dopo.
+            </div>
+            <i>→</i>
+            <div>
+              <b>Elaborare il linguaggio</b>Il testo diventa numeri, viene elaborato e infine riconvertito in
+              parole.
+            </div>
+          </div>
+          <div class="grid2">
+            <div class="cd">
+              <h3>Token</h3>
+              <p>
+                I mattoncini del testo: parole intere, sillabe o frammenti. Esempio: “algoritmi” può diventare
+                “algor” + “itmi”.
+              </p>
+              <input
+                id="ti"
+                type="text"
+                value="Gli algoritmi imparano dagli esempi."
+              />
+              <div class="tks" id="tkw">
+                <span style="background: #ccd8d4">Gli</span><span style="background: #74a0a5"> algor</span
+                ><span style="background: #aeb9b5">itmi</span><span style="background: #7b8fa8"> impar</span
+                ><span style="background: #8ca0a0">ano</span><span style="background: #ccd8d4"> dagli</span
+                ><span style="background: #74a0a5"> esemp</span><span style="background: #aeb9b5">i</span
+                ><span style="background: #7b8fa8">.</span>
+              </div>
+              <small id="tc">9 token · simulazione semplificata</small>
+            </div>
+            <div class="cd">
+              <h3>Context window</h3>
+              <p>
+                La quantità di testo che il modello riesce a tenere presente in una singola conversazione.
+              </p>
+              <p class="cwt">
+                <span class="out"
+                  >Ieri Marta ha chiesto all’assistente di riassumere il contratto, poi di confrontarlo con
+                  quello dell’anno scorso e</span
+                >
+                <span class="in">infine di scrivere una mail al fornitore con le differenze principali</span>
+              </p>
+              <small>Il modello “vede” solo la parte evidenziata: il resto è fuori dalla finestra.</small>
+            </div>
+            <div class="cd">
+              <h3>Embeddings</h3>
+              <p>Coordinate numeriche che collocano parole e frasi vicine quando hanno significato simile.</p>
+              <svg
+                class="emb"
+                role="img"
+                viewbox="0 0 320 220"
+              >
+                <ellipse cx="77" cy="58" fill="#2D3E46" opacity=".16" rx="48" ry="42"></ellipse>
+                <ellipse cx="236" cy="72" fill="#2F6F77" opacity=".16" rx="48" ry="38"></ellipse>
+                <ellipse cx="88" cy="167" fill="#586F95" opacity=".16" rx="48" ry="40"></ellipse>
+                <circle cx="60" cy="50" fill="#2D3E46" r="7"></circle>
+                <text text-anchor="middle" x="60" y="71">gatto</text>
+                <circle cx="95" cy="38" fill="#2D3E46" r="7"></circle>
+                <text text-anchor="middle" x="95" y="59">cane</text>
+                <circle cx="75" cy="85" fill="#2D3E46" r="7"></circle>
+                <text text-anchor="middle" x="75" y="106">leone</text>
+                <circle cx="230" cy="45" fill="#2F6F77" r="7"></circle>
+                <text text-anchor="middle" x="230" y="66">Roma</text>
+                <circle cx="262" cy="80" fill="#2F6F77" r="7"></circle>
+                <text text-anchor="middle" x="262" y="101">Milano</text>
+                <circle cx="215" cy="92" fill="#2F6F77" r="7"></circle>
+                <text text-anchor="middle" x="215" y="113">Parigi</text>
+                <circle cx="65" cy="170" fill="#586F95" r="7"></circle>
+                <text text-anchor="middle" x="65" y="191">pizza</text>
+                <circle cx="110" cy="185" fill="#586F95" r="7"></circle>
+                <text text-anchor="middle" x="110" y="206">pasta</text>
+                <circle cx="90" cy="145" fill="#586F95" r="7"></circle>
+                <text text-anchor="middle" x="90" y="166">pane</text>
+                </svg
+              ><small>Parole con significato simile stanno vicine.</small>
+            </div>
+            <div class="cd">
+              <h3>Parametri e dimensione (LLM e SLM)</h3>
+              <p>
+                I valori interni regolati durante l’addestramento. Contengono ciò che il modello ha
+                “imparato”. Gli SLM sono modelli linguistici più piccoli: meno potenti, ma veloci e adatti a
+                girare su dispositivi locali.
+              </p>
+              <div class="bars">
+                <div><span>SLM · alcuni miliardi di parametri</span><i style="width: 16%"></i></div>
+                <div><span>LLM · decine o centinaia di miliardi</span><i style="width: 100%"></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="cl">
+            <div>
+              <h3>Capacità e limiti</h3>
+              <p>
+                Scrivono, spiegano e traducono bene, ma possono sbagliare con sicurezza e non hanno accesso
+                diretto al mondo.
+              </p>
+              <ul>
+                <li>Scrivere, riassumere, tradurre</li>
+                <li>Spiegare e ragionare passo per passo</li>
+                <li>Programmare e correggere codice</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Dove sbagliano</h3>
+              <ul>
+                <li>Allucinazioni: risposte plausibili ma false</li>
+                <li>Conoscenza ferma alla data dell’addestramento</li>
+                <li>Contesto limitato e nessuna verifica del vero</li>
+              </ul>
+            </div>
+          </div>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Scrivi “Il gatto salta sul…”. Il modello assegna probabilità alle
+              continuazioni: “divano” è molto probabile, “frigorifero” meno. Ripetendo il processo costruisce
+              intere risposte.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Un LLM non consulta un archivio di risposte: genera. Per questo può essere
+              creativo, ma anche inventare dettagli plausibili e falsi, le cosiddette allucinazioni.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        data-t="Come funzionano gli LLM"
+        id="transformer"
+        style="--bg: #74a0a5; --fg: #0e1d24; --mu: #1e3339"
+      >
+        <div class="in">
+          <p class="sub">Transformer, attention, training</p>
+          <h2>Dentro il Transformer</h2>
+          <p class="lead">
+            Quasi tutti i modelli attuali usano la stessa architettura, il Transformer, presentata nel 2017.
+            Il suo segreto è guardare tutte le parole di un testo insieme, non una alla volta.
+          </p>
+          <ol class="st">
+            <li>
+              <h3>Architettura Transformer</h3>
+              <p>Una pila di blocchi identici, ciascuno con attention e una rete di elaborazione.</p>
+            </li>
+            <li>
+              <h3>Tokenizzazione</h3>
+              <p>Il testo viene spezzato in token, ognuno con un numero di riferimento.</p>
+            </li>
+            <li>
+              <h3>Embedding</h3>
+              <p>Ogni token diventa un vettore di numeri che ne rappresenta il significato.</p>
+            </li>
+            <li>
+              <h3>Positional encoding</h3>
+              <p>
+                Si aggiunge l’informazione sulla posizione, altrimenti “cane morde uomo” e “uomo morde cane”
+                sarebbero uguali.
+              </p>
+            </li>
+            <li>
+              <h3>Attention</h3>
+              <p>Il modello decide quali parti del testo contano di più per capire la parola corrente.</p>
+            </li>
+            <li>
+  <h3>Self-attention</h3>
+  <p>Ogni parola si confronta con tutte le altre della stessa frase per capirne il ruolo.</p>
+  <div class="atw">
+    <div class="pick" role="group">
+      <button data-group="att" data-target="att-3">luca</button
+      ><button data-group="att" data-target="att-0">era</button
+      ><button data-group="att" data-target="att-1">molto</button
+      ><button data-group="att" data-target="att-2">bello</button>
+    </div>
+    <div class="panel" id="att-0">
+      <p class="sent">
+        <span class="hi" style="--a: 0.55">Luca</span>
+        era
+        <span style="--a: 0.1">molto</span>
+        <span class="hi" style="--a: 0.35">bello</span>
+      </p>
+      <p>“era” guarda soprattutto “Luca” (55%). Pesi illustrativi.</p>
+    </div>
+    <div class="panel" id="att-1">
+      <p class="sent">
+        <span style="--a: 0.1">Luca</span>
+        <span style="--a: 0.15">era</span>
+        molto
+        <span class="hi" style="--a: 0.6">bello</span>
+      </p>
+      <p>“molto” guarda soprattutto “bello” (60%). Pesi illustrativi.</p>
+    </div>
+    <div class="panel" id="att-2">
+      <p class="sent">
+        <span class="hi" style="--a: 0.35">Luca</span>
+        <span style="--a: 0.15">era</span>
+        <span class="hi" style="--a: 0.45">molto</span>
+        bello
+      </p>
+      <p>“bello” guarda soprattutto “molto” (45%). Pesi illustrativi.</p>
+    </div>
+    <div class="panel" id="att-3">
+      <p class="sent">
+        Luca
+        <span class="hi" style="--a: 0.4">era</span>
+        <span style="--a: 0.1">molto</span>
+        <span style="--a: 0.3">bello</span>
+      </p>
+      <p>“Luca” guarda soprattutto “era” (40%). Pesi illustrativi.</p>
+    </div>
+  </div>
+</li>
+            <li>
+              <h3>Generazione del testo</h3>
+              <p>
+                Il modello sceglie un token, lo aggiunge al testo e ricomincia, fino alla risposta completa.
+              </p>
+              <div class="pb">
+                <div><span>Roma</span><i style="width: 276px"></i>92%</div>
+                <div><span>Milano</span><i style="width: 12px"></i>4%</div>
+                <div><span>una</span><i style="width: 6px"></i>2%</div>
+                <div><span>altro</span><i style="width: 6px"></i>2%</div>
+                <small>Dopo “La capitale d’Italia è”: il modello sceglie un token e ricomincia.</small>
+              </div>
+            </li>
+            <li>
+              <h3>Addestramento</h3>
+              <p>
+                Prima su moltissimo testo per prevedere la parola successiva, poi con feedback umano per
+                essere più utile e sicuro.
+              </p>
+            </li>
+            <li>
+              <h3>Fine-tuning</h3>
+              <p>
+                Un addestramento aggiuntivo, più piccolo e mirato, per specializzare il modello su un compito
+                o un settore.
+              </p>
+            </li>
+          </ol>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Nella frase “La banca ha chiuso, così siamo andati a sederci sulla riva”,
+              la self-attention collega “banca” al contesto e aiuta a capire che il significato rilevante
+              dipende dal resto della frase.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Il training richiede enormi risorse di calcolo; usare il modello già
+              addestrato è molto più leggero. Per questo la differenza fra addestramento e inferenza è
+              centrale nei costi e nell’impatto ambientale.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section data-t="Tools &amp; RAG" id="tools" style="--bg: #7b8fa8; --fg: #0e1a26; --mu: #22303f">
+        <div class="in">
+          <p class="sub">API, function calling, MCP</p>
+          <h2>Strumenti e conoscenza esterna</h2>
+          <p class="lead">
+            Da solo un LLM conosce solo ciò che ha visto durante l’addestramento. Con strumenti e recupero di
+            informazioni può consultare dati aggiornati e compiere azioni.
+          </p>
+          <p class="cap">
+            Funzioni esterne che il modello può richiamare: calcolatrice, ricerca, calendario, database.
+          </p>
+          <div  class="tabs" role="group">
+            <button data-group="tool" data-target="tool-0">Tool calling</button
+            ><button data-group="tool" data-target="tool-1">RAG</button
+            ><button data-group="tool" data-target="tool-2">MCP</button>
+          </div>
+          <div class="panel" id="tool-0">
+            <div class="chain">
+              <button data-group="n0" data-target="n0-0">Utente</button
+              ><button data-group="n0" data-target="n0-1">LLM</button
+              ><button data-group="n0" data-target="n0-2">Richiesta strutturata</button
+              ><button data-group="n0" data-target="n0-3">API del servizio</button
+              ><button data-group="n0" data-target="n0-4">Risultato</button
+              ><button data-group="n0" data-target="n0-5">Risposta</button>
+            </div>
+            <div class="panel nd" id="n0-0">
+              <h3>Utente</h3>
+              <p>Chiede: “Che tempo farà domani a Milano?”</p>
+            </div>
+            <div class="panel nd" id="n0-1">
+              <h3>LLM</h3>
+              <p>Capisce di non avere il dato e sceglie lo strumento adatto tra quelli disponibili.</p>
+            </div>
+            <div class="panel nd" id="n0-2">
+              <h3>Richiesta strutturata</h3>
+              <p>
+                Il modello non esegue nulla: produce una richiesta strutturata e il programma che lo ospita la
+                esegue.
+              </p>
+              <pre>{ "tool": "meteo", "città": "Milano", "giorno": "domani" }</pre>
+            </div>
+            <div class="panel nd" id="n0-3">
+              <h3>API del servizio</h3>
+              <p>
+                Porte di comunicazione standard tra programmi: una richiesta in un formato preciso, una
+                risposta in un altro. Meteo, posta, pagamenti: il modello li usa tramite API, con i permessi
+                concessi.
+              </p>
+            </div>
+            <div class="panel nd" id="n0-4">
+              <h3>Risultato</h3>
+              <p>Il servizio risponde con dati grezzi.</p>
+              <pre>{ "max": 9, "min": 3, "cielo": "pioggia leggera" }</pre>
+            </div>
+            <div class="panel nd" id="n0-5">
+              <h3>Risposta</h3>
+              <p>
+                Il modello trasforma i dati in una frase: “Domani a Milano pioggia leggera, fra 3 e 9 gradi.”
+              </p>
+            </div>
+          </div>
+          <div class="panel" id="tool-1">
+            <div class="chain">
+              <button data-group="n1" data-target="n1-0">Domanda</button
+              ><button data-group="n1" data-target="n1-1">Embedding</button
+              ><button data-group="n1" data-target="n1-2">Vector database</button
+              ><button data-group="n1" data-target="n1-3">Documenti trovati</button
+              ><button data-group="n1" data-target="n1-4">LLM + documenti</button
+              ><button data-group="n1" data-target="n1-5">Risposta</button>
+            </div>
+            <div class="panel nd" id="n1-0">
+              <h3>Domanda</h3>
+              <p>L’utente chiede: “Qual è la politica sui rimborsi?”</p>
+            </div>
+            <div class="panel nd" id="n1-1">
+              <h3>Embedding</h3>
+              <p>
+                Domanda e documenti vengono confrontati per somiglianza di significato, non per parole
+                identiche.
+              </p>
+            </div>
+            <div class="panel nd" id="n1-2">
+              <h3>Vector database</h3>
+              <p>Archivi che conservano embeddings e trovano rapidamente i testi più vicini alla domanda.</p>
+            </div>
+            <div class="panel nd" id="n1-3">
+              <h3>Documenti trovati</h3>
+              <p>Tornano i passaggi più vicini per significato, per esempio la pagina “Resi e rimborsi”.</p>
+            </div>
+            <div class="panel nd" id="n1-4">
+              <h3>LLM + documenti</h3>
+              <p>
+                Retrieval-Augmented Generation: prima si cercano documenti pertinenti, poi si usano per
+                scrivere la risposta.
+              </p>
+            </div>
+            <div class="panel nd" id="n1-5">
+              <h3>Risposta</h3>
+              <p>Il modello risponde in base ai documenti trovati, indicando la fonte.</p>
+            </div>
+          </div>
+          <div class="panel" id="tool-2">
+            <div class="chain">
+              <button data-group="n2" data-target="n2-0">App con LLM</button
+              ><button data-group="n2" data-target="n2-1">Protocollo MCP</button
+              ><button data-group="n2" data-target="n2-2">Server MCP</button
+              ><button data-group="n2" data-target="n2-3">Risposta uniforme</button>
+            </div>
+            <div class="panel nd" id="n2-0">
+              <h3>App con LLM</h3>
+              <p>Il client: un assistente, un editor, un agente.</p>
+            </div>
+            <div class="panel nd" id="n2-1">
+              <h3>Protocollo MCP</h3>
+              <p>
+                Model Context Protocol: uno standard aperto per collegare i modelli a strumenti e dati in modo
+                uniforme.
+              </p>
+            </div>
+            <div class="panel nd" id="n2-2">
+              <h3>Server MCP</h3>
+              <p>
+                Un piccolo programma che espone uno strumento o una fonte di dati: calendario, file, database,
+                email.
+              </p>
+            </div>
+            <div class="panel nd" id="n2-3">
+              <h3>Risposta uniforme</h3>
+              <p>
+                Ogni server risponde nello stesso formato: lo stesso modello usa strumenti diversi senza
+                integrazioni su misura.
+              </p>
+            </div>
+          </div>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Chiedi a un assistente aziendale: “Qual è la nostra politica sui
+              rimborsi?”. Con il RAG cerca il documento giusto nell’archivio e risponde citando quello, non la
+              sua memoria generica.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Il RAG riduce le allucinazioni, ma non le elimina: la qualità della
+              risposta dipende da quella dei documenti trovati.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section data-t="AI Agents" id="agenti" style="--bg: #3a4d55; --fg: #eaf0ee; --mu: #b9c7c5">
+        <div class="in">
+          <p class="sub">Strumenti, memoria, multi-agente</p>
+          <h2>Quando il modello passa all’azione</h2>
+          <p class="lead">
+            Un AI Agent è un sistema che usa un LLM per perseguire un obiettivo: pianifica, usa strumenti,
+            osserva i risultati e corregge il tiro.
+          </p>
+          <p class="cap">
+            Programmi che ricevono un obiettivo e decidono da soli i passi per raggiungerlo. L’LLM risponde a
+            una domanda. L’agente porta avanti un compito in più passaggi.
+          </p>
+          <div class="vs">
+            <div>
+              <h3>LLM</h3>
+              <ul>
+                <li>Riceve testo e produce testo</li>
+                <li>Un passaggio per volta</li>
+                <li>Non agisce nel mondo</li>
+              </ul>
+            </div>
+            <div>
+              <h3>AI Agent</h3>
+              <ul>
+                <li>Riceve un obiettivo</li>
+                <li>Pianifica più passaggi</li>
+                <li>Usa strumenti e controlla i risultati</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ag2">
+            <svg  
+            class="anat" role="group" viewbox="0 0 400 340">
+              <line x1="200" x2="200" y1="170" y2="40"></line>
+              <line x1="200" x2="350" y1="170" y2="170"></line>
+              <line x1="200" x2="200" y1="170" y2="300"></line>
+              <line x1="200" x2="50" y1="170" y2="170"></line>
+              <g  data-group="anat" data-target="anat-0">
+                <circle class="core" cx="200" cy="170" r="52"></circle>
+                <text text-anchor="middle" x="200" y="175">LLM</text>
+              </g>
+              <g  data-group="anat" data-target="anat-1">
+                <circle class="sat" cx="200" cy="40" r="38"></circle>
+                <text text-anchor="middle" x="200" y="45">Planning</text>
+              </g>
+              <g  data-group="anat" data-target="anat-2">
+                <circle class="sat" cx="350" cy="170" r="38"></circle>
+                <text text-anchor="middle" x="350" y="175">Tools</text>
+              </g>
+              <g data-group="anat" data-target="anat-3">
+                <circle class="sat" cx="200" cy="300" r="38"></circle>
+                <text text-anchor="middle" x="200" y="305">Memory</text>
+              </g>
+              <g  data-group="anat" data-target="anat-4">
+                <circle class="sat" cx="50" cy="170" r="38"></circle>
+                <text text-anchor="middle" x="50" y="175">Azioni</text>
+              </g>
+            </svg>
+            <div class="def">
+              <div class="panel" id="anat-0">
+                <h3>L’LLM come cervello</h3>
+                <p>Interpreta la situazione e sceglie la mossa successiva.</p>
+              </div>
+              <div class="panel" id="anat-1">
+                <h3>Planning</h3>
+                <p>Scompone un obiettivo grande in passi piccoli e li riordina se qualcosa cambia.</p>
+              </div>
+              <div class="panel" id="anat-2">
+                <h3>Tools</h3>
+                <p>Le mani dell’agente: ricerca web, file, codice, applicazioni.</p>
+              </div>
+              <div class="panel" id="anat-3">
+                <h3>Memory</h3>
+                <p>
+                  Tiene traccia di ciò che è stato fatto e di ciò che sa dell’utente, a breve e a lungo
+                  termine.
+                </p>
+              </div>
+              <div class="panel" id="anat-4">
+                <h3>Azioni e feedback</h3>
+                <p>Ogni azione produce un risultato che l’agente legge prima di decidere come proseguire.</p>
+              </div>
+            </div>
+          </div>
+          <h3 class="hh">Come funziona</h3>
+          <p class="cap" style="margin-top: 0.2rem">
+            Un ciclo continuo: osserva, pianifica, agisce, controlla il risultato.
+          </p>
+          <div  class="loop" role="group">
+            <button data-group="loop" data-target="loop-0">Osserva</button
+            ><button data-group="loop" data-target="loop-1">Pianifica</button
+            ><button data-group="loop" data-target="loop-2">Agisce</button
+            ><button data-group="loop" data-target="loop-3">Verifica</button>
+          </div>
+          <div class="panel lp" id="loop-0">
+            L’agente legge l’obiettivo e lo stato attuale: messaggi, file, risultati dei passi precedenti.
+          </div>
+          <div class="panel lp" id="loop-1">
+            Il modello scompone il compito e sceglie il prossimo passo e lo strumento da usare.
+          </div>
+          <div class="panel lp" id="loop-2">
+            Viene richiamato uno strumento: una ricerca, un calcolo, la scrittura di un file.
+          </div>
+          <div class="panel lp" id="loop-3">
+            Si controlla il risultato. Se è insufficiente si torna a pianificare, altrimenti si termina.
+          </div>
+          <h3 class="hh">Multi-agent systems</h3>
+          <div class="ag2">
+            <svg
+              class="mas"
+              role="img"
+              viewbox="0 0 400 190"
+            >
+              <line x1="200" x2="70" y1="50" y2="120"></line>
+              <line x1="200" x2="200" y1="50" y2="120"></line>
+              <line x1="200" x2="330" y1="50" y2="120"></line>
+              <line x1="120" x2="150" y1="140" y2="140"></line>
+              <line x1="250" x2="280" y1="140" y2="140"></line>
+              <rect height="40" rx="10" width="110" x="145" y="10"></rect>
+              <text text-anchor="middle" x="200" y="35">Coordinatore</text>
+              <rect height="40" rx="10" width="100" x="20" y="120"></rect>
+              <text text-anchor="middle" x="70" y="145">Ricerca</text>
+              <rect height="40" rx="10" width="100" x="150" y="120"></rect>
+              <text text-anchor="middle" x="200" y="145">Scrittura</text>
+              <rect height="40" rx="10" width="100" x="280" y="120"></rect>
+              <text text-anchor="middle" x="330" y="145">Verifica</text>
+            </svg>
+
+            <div>
+              <p>
+                Più agenti con ruoli diversi, per esempio uno che cerca, uno che scrive e uno che verifica.
+              </p>
+              <h3>Collaborazione</h3>
+              <p>Gli agenti si scambiano risultati e si controllano a vicenda, come un piccolo team.</p>
+            </div>
+          </div>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Chiedi: “Organizzami un weekend a Lisbona”. L’agente cerca voli, confronta
+              hotel, controlla il calendario e ti propone un itinerario. Prima di pagare dovrebbe chiedere
+              conferma.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Più autonomia significa più utilità, ma anche più rischio di errori che si
+              propagano. Per questo contano permessi limitati e un controllo umano sulle azioni importanti.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section data-t="Famiglie di LLM" id="famiglie" style="--bg: #2d3e46; --fg: #eaf0ee; --mu: #b0bfbd">
+        <div class="in">
+          <p class="sub">GPT, Claude, Gemini, Llama, Mistral, DeepSeek</p>
+          <h2>Le principali famiglie di modelli</h2>
+          <p class="lead">
+            Esistono molti modelli, ma poche famiglie dominano la scena. Differiscono per azienda, filosofia e
+            apertura del codice.
+          </p>
+          <div class="tabs" role="group">
+            <button data-filter="all">Tutte</button><button data-filter="o">Open-weight</button
+            ><button data-filter="p">Proprietari</button>
+          </div>
+          <div class="fam">
+            <article data-o="p" style="--c: #ccd8d4">
+              <h3>GPT</h3>
+              <p class="co">OpenAI</p>
+              <p>Modelli di intelligenza artificiale di OpenAI.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Proprietari, con accesso tramite app e API</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Testo, immagini e audio, secondo la versione</dd>
+                <dt>Punti di forza</dt>
+                <dd>Ecosistema ampio, molti strumenti integrati, uso generalista</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Assistenti, scrittura, programmazione</dd>
+              </dl>
+              <a href="https://openai.com/" rel="noopener" target="_blank">Sito ufficiale</a>
+            </article>
+            <article data-o="p" style="--c: #74a0a5">
+              <h3>Claude</h3>
+              <p class="co">Anthropic</p>
+              <p>Modelli linguistici sviluppati da Anthropic.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Proprietari</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Testo e immagini, anche documenti lunghi</dd>
+                <dt>Punti di forza</dt>
+                <dd>Testi lunghi, scrittura accurata, attenzione alla sicurezza</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Analisi di documenti, codice, assistenza</dd>
+              </dl>
+              <a href="https://www.anthropic.com/" rel="noopener" target="_blank">Sito ufficiale</a>
+            </article>
+            <article data-o="p" style="--c: #aeb9b5">
+              <h3>Gemini</h3>
+              <p class="co">Google</p>
+              <p>Modelli multimodali sviluppati da Google.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Proprietari, con alcune versioni aperte più piccole</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Pensato fin dall’inizio per testo, immagini, audio e video</dd>
+                <dt>Punti di forza</dt>
+                <dd>Multimodalità e integrazione con i servizi Google</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Ricerca, immagini e video, produttività</dd>
+              </dl>
+              <a href="https://deepmind.google/technologies/gemini/" rel="noopener" target="_blank"
+                >Sito ufficiale</a
+              >
+            </article>
+            <article data-o="o" style="--c: #7b8fa8">
+              <h3>Llama</h3>
+              <p class="co">Meta</p>
+              <p>Famiglia di modelli open-weight.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Open-weight</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Soprattutto testo, alcune versioni leggono immagini</dd>
+                <dt>Punti di forza</dt>
+                <dd>Modelli scaricabili, personalizzabili e installabili in locale</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Sviluppo, ricerca, uso su infrastrutture proprie</dd>
+              </dl>
+              <a href="https://www.llama.com/" rel="noopener" target="_blank">Sito ufficiale</a>
+            </article>
+            <article data-o="op" style="--c: #8ca0a0">
+              <h3>Mistral</h3>
+              <p class="co">Mistral AI</p>
+              <p>Modelli open-weight e proprietari.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Sia open-weight sia proprietari</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Soprattutto testo, alcune versioni multimodali</dd>
+                <dt>Punti di forza</dt>
+                <dd>Modelli efficienti, azienda europea</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Uso aziendale, applicazioni leggere</dd>
+              </dl>
+              <a href="https://mistral.ai/" rel="noopener" target="_blank">Sito ufficiale</a>
+            </article>
+            <article data-o="o" style="--c: #ccd8d4">
+              <h3>DeepSeek</h3>
+              <p class="co">DeepSeek</p>
+              <p>Modelli di intelligenza artificiale di DeepSeek.</p>
+              <dl>
+                <dt>Licenza</dt>
+                <dd>Prevalentemente open-weight</dd>
+                <dt>Capacità multimodali</dt>
+                <dd>Soprattutto testo</dd>
+                <dt>Punti di forza</dt>
+                <dd>Buoni risultati con costi di calcolo contenuti, ragionamento</dd>
+                <dt>Applicazioni principali</dt>
+                <dd>Ricerca, programmazione, sperimentazione</dd>
+              </dl>
+              <a href="https://www.deepseek.com/" rel="noopener" target="_blank">Sito ufficiale</a>
+            </article>
+          </div>
+          <p class="cap" style="font-size: 0.9rem">
+            Open-weight: i parametri del modello sono scaricabili, ma questo non significa sempre codice o
+            dati di addestramento aperti.
+          </p>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Non esiste il modello migliore in assoluto: per un testo creativo, un
+              documento lungo o un progetto che deve girare in locale, la scelta cambia.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Versioni, prezzi e prestazioni cambiano in fretta: prima di scegliere,
+              consulta sempre il sito ufficiale.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section data-t="Riflessione etica" id="etica" style="--bg: #1f2c32; --fg: #eaf0ee; --mu: #a9b9b7">
+        <div class="in">
+          <p class="sub">Cosa cambia nelle nostre vite</p>
+          <h2>Intelligenza artificiale e vita delle persone</h2>
+          <p class="lead">
+            Ogni tecnologia potente cambia chi la usa. Capire come funzionano gli LLM serve anche a questo:
+            scegliere come, quando e se usarli.
+          </p>
+          <div class="eth">
+            <div class="orb">
+              <button data-group="eth" data-target="eth-0" style="left: 50%; top: 10%">Pregiudizi</button
+              ><button data-group="eth" data-target="eth-1" style="left: 78%; top: 22%">Lavoro</button
+              ><button data-group="eth" data-target="eth-2" style="left: 90%; top: 50%">Verità</button
+              ><button data-group="eth" data-target="eth-3" style="left: 78%; top: 78%">Privacy</button
+              ><button data-group="eth" data-target="eth-4" style="left: 50%; top: 90%">Pensiero</button
+              ><button data-group="eth" data-target="eth-5" style="left: 22%; top: 78%">Relazioni</button
+              ><button data-group="eth" data-target="eth-6" style="left: 10%; top: 50%">Ambiente</button
+              ><button data-group="eth" data-target="eth-7" style="left: 22%; top: 22%">Responsabilità</button
+              ><span>Persona</span>
+            </div>
+            <div class="def">
+              <div class="panel" id="eth-0">
+                <h3>Pregiudizi e equità</h3>
+                <p>
+                  I modelli imparano da testi scritti da persone, e ne ereditano stereotipi e lacune. Se un
+                  sistema aiuta a selezionare candidati o a valutare un prestito, un pregiudizio nascosto
+                  diventa una decisione che incide su una vita reale. Servono verifiche, dati rappresentativi
+                  e la possibilità di contestare l’esito.
+                </p>
+              </div>
+              <div class="panel" id="eth-1">
+                <h3>Lavoro e competenze</h3>
+                <p>
+                  Molte professioni cambieranno più di quanto scompariranno: alcuni compiti si automatizzano,
+                  altri nascono. La domanda onesta non è solo “quali mestieri restano”, ma chi paga il costo
+                  della transizione e chi ne raccoglie i benefici.
+                </p>
+              </div>
+              <div class="panel" id="eth-2">
+                <h3>Verità e fiducia</h3>
+                <p>
+                  Un testo fluido sembra vero anche quando non lo è. Allucinazioni, contenuti falsi creati in
+                  massa e immagini manipolate rendono più difficile fidarsi di ciò che leggiamo. Verificare le
+                  fonti diventa una competenza civica.
+                </p>
+              </div>
+              <div class="panel" id="eth-3">
+                <h3>Privacy e dati</h3>
+                <p>
+                  Ciò che scriviamo a un assistente può essere conservato e usato. Prima di condividere dati
+                  personali, sanitari o di lavoro conviene sapere dove vanno, per quanto tempo e con quali
+                  garanzie.
+                </p>
+              </div>
+              <div class="panel" id="eth-4">
+                <h3>Pensiero autonomo</h3>
+                <p>
+                  Delegare è comodo, ma una competenza non esercitata si indebolisce. Usare l’AI per ampliare
+                  il proprio ragionamento è diverso dall’usarla al posto suo, soprattutto a scuola e nella
+                  formazione.
+                </p>
+              </div>
+              <div class="panel" id="eth-5">
+                <h3>Relazioni umane</h3>
+                <p>
+                  Assistenti sempre disponibili e compiacenti possono consolare, ma anche sostituire il
+                  confronto con persone vere. Vale la pena chiedersi che cosa non vogliamo delegare mai.
+                </p>
+              </div>
+              <div class="panel" id="eth-6">
+                <h3>Ambiente e risorse</h3>
+                <p>
+                  Addestrare e far funzionare modelli grandi consuma energia, acqua e materiali. Efficienza,
+                  modelli più piccoli e trasparenza sui consumi fanno parte della discussione etica.
+                </p>
+              </div>
+              <div class="panel" id="eth-7">
+                <h3>Responsabilità</h3>
+                <p>
+                  Quando un sistema sbaglia, chi risponde: chi lo ha costruito, chi lo ha messo in uso o chi
+                  lo ha utilizzato? Regole come l’AI Act europeo cercano di assegnare queste responsabilità,
+                  soprattutto per gli usi ad alto rischio.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="qq">
+            <div class="qa">
+              <h3>Quali compiti sono felice di delegare, e quali voglio continuare a fare io?</h3>
+              <p>
+                Non esiste una risposta giusta per tutti, ma un criterio utile. Conviene delegare ciò che è
+                ripetitivo e a basso rischio: trascrivere, formattare, preparare una prima bozza. Conviene
+                tenere per sé ciò in cui contano il giudizio, la relazione e l’imparare. Un test semplice: se
+                tra un anno non sapessi più farlo da solo e mi dispiacerebbe, è meglio non delegarlo del
+                tutto.
+              </p>
+            </div>
+            <div class="qa">
+              <h3>Chi beneficia di questa tecnologia, e chi ne sopporta i costi?</h3>
+              <p>
+                Beneficiano chi sviluppa i modelli e chi li usa per lavorare più in fretta o per accedere più
+                facilmente a conoscenze e servizi. I costi possono ricadere su chi svolge mansioni
+                automatizzabili, su chi in alcuni casi etichetta i dati con paghe basse, su autori i cui testi
+                entrano nell’addestramento e su chi vive vicino ai grandi centri di calcolo, per energia e
+                acqua. La distribuzione di benefici e costi non è fissa: dipende anche dalle regole che
+                scegliamo.
+              </p>
+            </div>
+            <div class="qa">
+              <h3>Come mi accorgo che mi sto fidando troppo?</h3>
+              <p>
+                Alcuni segnali: smetto di rileggere, non controllo le fonti, uso una risposta senza averla
+                capita, mi infastidisco quando mi contraddice, consulto l’assistente prima ancora di provare a
+                pensarci. Qualche rimedio: chiedere da dove viene un’informazione, verificarla su una fonte
+                indipendente e provare a rispondere da soli prima di chiedere.
+              </p>
+            </div>
+          </div>
+          <div class="twin">
+            <p class="ex">
+              <b>Esempio pratico</b>Prima di affidarti a una risposta importante, fatti tre domande: da dove
+              viene? Posso verificarla? Cosa succede se è sbagliata? Se l’ultima risposta è “molto”, serve un
+              controllo umano.
+            </p>
+            <p class="dp">
+              <b>Approfondimento</b>Questa pagina non dà verdetti: l’AI non è né salvezza né minaccia di per
+              sé. Cambia secondo chi la progetta, chi la regola e chi la usa. Ognuno di noi è una parte di
+              questa scelta, anche solo decidendo quando fidarsi.
+            </p>
+          </div>
+          <footer>
+            LLM &amp; AI World · progetto di educazione civica, realizzato da Ceresoli Ettore e Androni
+            Lorenzo, classe 5Bi. Le informazioni sui modelli cambiano in fretta: verifica sempre le fonti
+            ufficiali.
+          </footer>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
