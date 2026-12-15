@@ -178,7 +178,7 @@ Durante lo sviluppo sono stati utilizzati i seguenti branch:
 - `feature/interazioni-javascript`: dedicato alle funzionalità interattive realizzate con JavaScript.
 - `docs/istruzioni-progetto`: dedicato alla documentazione e alle istruzioni del progetto.
 
-Il lavoro è stato organizzato creando branch separati per le diverse attività. Una volta completate le modifiche, i branch sono stati integrati nel branch `main) tramite operazioni di merge. In questo modo la versione principale ha raccolto il lavoro svolto nelle diverse parti del progetto. Anche gli aggiornamenti successivi alla documentazione sono stati registrati con commit su `main`.
+Il lavoro è stato organizzato creando branch separati per le diverse attività. Una volta completate le modifiche, i branch sono stati integrati nel branch `main` tramite operazioni di merge. In questo modo la versione principale ha raccolto il lavoro svolto nelle diverse parti del progetto. Anche gli aggiornamenti successivi alla documentazione sono stati registrati con commit su `main`.
 
 ### 11.2 Suddivisione delle attività tra i componenti del gruppo
 
