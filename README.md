@@ -4,12 +4,14 @@ Un viaggio alla scoperta dei **Large Language Models (LLM)** e dell'intelligenza
 
 Il progetto è stato realizzato per **Educazione civica** con l'obiettivo di spiegare in modo visivo e interattivo come funzionano i modelli linguistici e quali opportunità e responsabilità portano con sé.
 
-## 🌐 Visualizza il progetto
+## 🌐 Visita il sito
 
-Il sito può essere aperto direttamente nel browser oppure pubblicato online tramite **GitHub Pages**.
+Il progetto è online e accessibile direttamente dal browser grazie a **GitHub Pages**.
 
-- **Repository:** https://github.com/LorAnd245/LLM_ED-CIVICA
-- **Sito online:** da configurare tramite GitHub Pages (vedi la sezione dedicata qui sotto).
+- **Sito pubblicato:** https://lorand245.github.io/LLM_ED-CIVICA/
+- **Repository GitHub:** https://github.com/LorAnd245/LLM_ED-CIVICA
+
+La pubblicazione è già attiva: il sito viene distribuito a partire dal branch `main`, nella cartella principale (`/(root)`). Quando vengono caricate nuove modifiche su `main`, GitHub Pages avvia automaticamente un nuovo aggiornamento del sito.
 
 ## 📚 Contenuti
 
@@ -35,32 +37,25 @@ LLM_ED-CIVICA/
 └── DOCUMENTAZIONE.md   # Documentazione tecnica e istruzioni
 ```
 
-## 🚀 Come avviare il sito
+## 🚀 Avvio in locale
 
 Non è necessario installare programmi o librerie.
 
-1. Scaricare o clonare il repository.
+1. Clonare o scaricare il repository.
 2. Aprire la cartella del progetto.
 3. Aprire il file `index.html` con un browser aggiornato.
 
-In alternativa, è possibile usare l'estensione **Live Server** di Visual Studio Code per avviare una piccola anteprima locale.
+In alternativa, è possibile usare l'estensione **Live Server** di Visual Studio Code per visualizzare il sito durante lo sviluppo.
 
 ## 🌍 Pubblicazione con GitHub Pages
 
-Il progetto è un sito statico e può quindi essere ospitato gratuitamente con GitHub Pages.
+Il sito è già pubblicato tramite **GitHub Pages**. La configurazione utilizza il branch `main` e la cartella principale del repository (`/(root)`).
 
-1. Aprire il repository su GitHub.
-2. Entrare in **Settings → Pages**.
-3. Nella sezione **Build and deployment**, selezionare **Deploy from a branch**.
-4. Selezionare il branch **main** e la cartella **/(root)**.
-5. Premere **Save**.
-6. Attendere la pubblicazione: GitHub mostrerà l'indirizzo del sito nella stessa pagina.
-
-L'indirizzo previsto sarà:
+Per consultare il sito è sufficiente visitare:
 
 https://lorand245.github.io/LLM_ED-CIVICA/
 
-Dopo ogni modifica caricata sul branch `main`, GitHub Pages aggiornerà il sito automaticamente. La prima pubblicazione può richiedere qualche minuto.
+Dopo aver caricato nuove modifiche su `main`, GitHub Actions esegue il processo di build e deployment. Al termine, la versione online viene aggiornata automaticamente; la pubblicazione può richiedere alcuni minuti.
 
 ## 🛠️ Tecnologie utilizzate
 
@@ -68,6 +63,8 @@ Dopo ogni modifica caricata sul branch `main`, GitHub Pages aggiornerà il sito 
 - **CSS3** – grafica, layout, colori, animazioni e adattamento ai diversi dispositivi.
 - **JavaScript** – gestione delle interazioni e degli elementi dinamici.
 - **Google Fonts** – caratteri Bricolage Grotesque e Literata.
+- **Git e GitHub** – gestione delle versioni, dei branch e dei merge.
+- **GitHub Pages** – pubblicazione del sito online.
 
 Il progetto non utilizza framework o dipendenze da installare.
 
