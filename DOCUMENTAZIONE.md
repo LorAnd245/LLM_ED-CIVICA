@@ -1,161 +1,149 @@
 # Documentazione tecnica – LLM AI World
 
-## 1. Descrizione del progetto
+## 1. Presentazione
 
-LLM AI World è un sito web realizzato per un progetto di Educazione civica. Il suo scopo è accompagnare il visitatore alla scoperta dell'intelligenza artificiale, concentrandosi sui Large Language Models (LLM), sul loro funzionamento, sugli strumenti che possono utilizzare e sulle conseguenze del loro impiego nella società.
+LLM AI World è un sito web realizzato per un progetto di Educazione civica. Il percorso spiega l'intelligenza artificiale, i Large Language Models, le tecnologie alla base del loro funzionamento, gli strumenti esterni che possono utilizzare e le conseguenze del loro impiego nella società.
 
-La navigazione è pensata come una discesa simbolica in otto livelli. Ogni sezione affronta un argomento specifico e combina spiegazioni testuali, schemi, elementi grafici e contenuti interattivi.
+La navigazione è costruita come una discesa simbolica. La pagina iniziale introduce il tema; seguono sette sezioni tematiche, ciascuna con testi, esempi, schemi e componenti interattivi.
 
-## 2. Tecnologie utilizzate
+**Sito online:** https://lorand245.github.io/LLM_ED-CIVICA/  
+**Repository:** https://github.com/LorAnd245/LLM_ED-CIVICA
 
-Il sito è stato sviluppato utilizzando tecnologie web di base:
+## 2. Tecnologie
 
-- **HTML5:** definisce la struttura della pagina, i contenuti e le diverse sezioni.
-- **CSS3:** gestisce colori, caratteri, spaziature, disposizione degli elementi, effetti grafici e adattamento agli schermi.
-- **JavaScript:** gestisce le interazioni dell'utente e aggiorna dinamicamente gli elementi della pagina.
-- **Google Fonts:** fornisce i caratteri Bricolage Grotesque e Literata.
+Il progetto utilizza tecnologie web standard:
 
-Non sono necessari framework, compilatori, database o installazioni di pacchetti.
+- **HTML5:** struttura della pagina, contenuti, sezioni, pulsanti e schemi SVG.
+- **CSS3:** palette cromatica, tipografia, layout, componenti grafici, effetti e media query.
+- **JavaScript:** gestione degli eventi, pannelli, filtri, tokenizzatore, navigazione e grafica generata.
+- **Google Fonts:** caratteri Bricolage Grotesque e Literata.
+
+Non sono presenti framework JavaScript, dipendenze da installare, database o servizi backend. Il sito viene eseguito direttamente nel browser.
 
 ## 3. Organizzazione dei file
 
-Il progetto è composto da tre file principali:
-
-| File | Funzione |
+| File | Contenuto |
 |---|---|
-| `index.html` | Contiene la struttura della pagina e tutti i contenuti. |
-| `style.css` | Contiene le regole grafiche e il layout. |
-| `script.js` | Contiene il codice che gestisce le interazioni. |
+| `index.html` | Struttura della pagina, testi, sezioni, pulsanti e diagrammi SVG. |
+| `style.css` | Aspetto grafico, colori, dimensioni, disposizione e adattamento agli schermi. |
+| `script.js` | Logica delle interazioni e generazione degli elementi dinamici. |
+| `README.md` | Presentazione del progetto e istruzioni rapide. |
+| `DOCUMENTAZIONE.md` | Questa documentazione tecnica. |
 
-Sono inoltre presenti:
+Il foglio CSS è collegato nell'elemento `head` tramite `link`; lo script JavaScript è caricato alla fine del `body`.
 
-- `README.md`: presenta il progetto e spiega come avviarlo.
-- `DOCUMENTAZIONE.md`: descrive il funzionamento tecnico e la struttura del sito.
+## 4. Organizzazione dei contenuti
 
-Nel file HTML il foglio di stile è collegato tramite il tag `<link>`, mentre il codice JavaScript viene caricato tramite il tag `<script>`.
-
-## 4. Struttura dei contenuti
-
-La pagina è organizzata in otto sezioni principali, identificate nel codice HTML da elementi `<section>`.
+La pagina contiene una sezione introduttiva e sette aree di approfondimento.
 
 ### 4.1 Intelligenza artificiale
 
-Introduce il concetto di intelligenza artificiale e il rapporto tra AI, Machine Learning, Deep Learning e AI generativa. Presenta inoltre alcune tappe dell'evoluzione dell'AI e il concetto di rete neurale.
+Introduce AI, Machine Learning, Deep Learning e AI generativa. Presenta alcune tappe storiche e un esempio grafico di rete neurale.
 
 ### 4.2 Large Language Models
 
-Spiega cosa sono i modelli linguistici di grandi dimensioni e introduce concetti fondamentali come token, context window, embeddings e parametri. Vengono presentate anche le capacità e i limiti di questi sistemi.
+Spiega cosa sono gli LLM e introduce token, context window, embeddings e parametri. Descrive anche capacità e limiti, comprese le allucinazioni.
 
-### 4.3 Transformer
+### 4.3 Dentro il Transformer
 
-Descrive l'architettura Transformer e alcuni dei suoi elementi principali: tokenizzazione, embedding, positional encoding, attention e self-attention. La sezione illustra inoltre il processo di generazione del testo e le fasi di addestramento e fine-tuning.
+Descrive l'architettura Transformer e i suoi elementi: tokenizzazione, embedding, positional encoding, attention e self-attention. Approfondisce inoltre addestramento, fine-tuning e generazione del testo.
 
 ### 4.4 Strumenti e conoscenza esterna
 
-Mostra come un modello possa utilizzare informazioni esterne e strumenti. Vengono affrontati il funzionamento delle API, il recupero di documenti, i vector database, il concetto di RAG e il protocollo MCP.
+Presenta il collegamento tra modelli e fonti esterne attraverso API, recupero dei documenti, vector database, RAG e protocollo MCP.
 
 ### 4.5 AI Agent
 
-Approfondisce gli agenti basati su intelligenza artificiale. Presenta il ruolo del modello, la pianificazione delle attività, l'utilizzo degli strumenti, la memoria, le azioni e il feedback. Introduce anche i sistemi multi-agente.
+Descrive gli agenti AI, la pianificazione, l'utilizzo degli strumenti, la memoria, le azioni, il feedback e la collaborazione tra più agenti.
 
 ### 4.6 Famiglie di modelli
 
-Presenta alcune delle principali famiglie di modelli linguistici: GPT, Claude, Gemini, Llama, Mistral e DeepSeek, con collegamenti ai rispettivi siti ufficiali.
+Propone una panoramica delle famiglie GPT, Claude, Gemini, Llama, Mistral e DeepSeek. I contenuti includono collegamenti ai siti di riferimento e strumenti di filtro.
 
 ### 4.7 Etica e società
 
-Analizza le conseguenze dell'intelligenza artificiale nella vita quotidiana. Gli argomenti comprendono pregiudizi, lavoro, affidabilità delle informazioni, privacy, autonomia personale, relazioni umane, ambiente e responsabilità.
+Affronta pregiudizi, lavoro, veridicità delle informazioni, privacy, pensiero autonomo, relazioni umane, impatto ambientale e responsabilità. La sezione termina con domande di riflessione.
 
-### 4.8 Riflessione finale
+## 5. Funzionamento di JavaScript
 
-Conclude il percorso con alcune domande che invitano il visitatore a riflettere su quali attività delegare all'AI, su chi beneficia di questa tecnologia e sul rischio di fidarsi eccessivamente delle risposte generate.
+Il file `script.js` gestisce cinque gruppi principali di funzionalità.
 
-## 5. Funzionamento delle interazioni JavaScript
+### 5.1 Gestione dei pannelli
 
-Il file `script.js` gestisce le principali interazioni presenti nella pagina.
+La funzione `mostra(pulsante)` utilizza gli attributi personalizzati `data-group` e `data-target`.
 
-### Selezione di pannelli e schemi
+Quando viene selezionato un elemento:
+1. individua gli elementi appartenenti allo stesso gruppo;
+2. aggiorna l'attributo `aria-pressed`;
+3. mostra il pannello collegato all'elemento selezionato;
+4. nasconde gli altri pannelli del gruppo.
 
-Gli elementi interattivi utilizzano attributi personalizzati come `data-group` e `data-target`.
+All'avvio viene selezionato il primo elemento di ciascun gruppo, così da mostrare subito un contenuto iniziale.
 
-Quando l'utente seleziona un elemento:
+### 5.2 Accessibilità degli schemi SVG
 
-1. JavaScript individua gli elementi appartenenti allo stesso gruppo.
-2. Aggiorna lo stato del pulsante selezionato tramite l'attributo `aria-pressed`.
-3. Mostra il pannello collegato all'elemento selezionato.
-4. Nasconde gli altri pannelli dello stesso gruppo.
+Gli elementi SVG con `data-target` vengono impostati come controlli tramite `role="button"` e `tabIndex`. In questo modo sono raggiungibili con Tab e attivabili con Invio o Spazio. La gestione degli eventi consente di utilizzare gli schemi anche senza mouse.
 
-All'apertura della pagina viene selezionato automaticamente il primo elemento di ciascun gruppo.
+### 5.3 Filtro delle famiglie di modelli
 
-### Navigazione con tastiera
+I pulsanti con attributo `data-filter` filtrano gli articoli della sezione dedicata ai modelli. JavaScript aggiorna `aria-pressed` e nasconde gli articoli che non corrispondono al filtro selezionato. Il filtro iniziale è “Tutte”.
 
-Gli schemi SVG interattivi vengono resi raggiungibili tramite il tasto Tab. L'attivazione può avvenire anche con i tasti Invio e Spazio, oltre che con il mouse.
+### 5.4 Tokenizzatore dimostrativo
 
-### Filtri dei contenuti
+L'evento `input` sull'elemento `#ti` legge il testo inserito, lo limita a 140 caratteri e lo divide con un'espressione regolare in frammenti dimostrativi. Ogni frammento viene creato come elemento `span`, colorato e inserito nel contenitore `#tkw`. Il contatore `#tc` mostra il numero di frammenti.
 
-Gli elementi che utilizzano l'attributo `data-filter` permettono di filtrare le famiglie di modelli mostrate nella pagina. Quando viene selezionato un filtro, JavaScript aggiorna gli elementi visibili e lo stato del pulsante attivo.
+Si tratta di una simulazione didattica semplificata: non riproduce il tokenizer reale di uno specifico modello.
 
-### Navigazione e scorrimento
+### 5.5 Navigazione, profondità e rete neurale
 
-La pagina utilizza elementi di navigazione e indicatori aggiornati tramite JavaScript, in modo da aiutare il visitatore a orientarsi durante il percorso.
+Lo script legge le sezioni presenti in `main` e crea automaticamente un punto di navigazione per ciascuna. Durante lo scorrimento calcola la sezione attiva, aggiorna il punto corrispondente e modifica l'indicatore di profondità.
 
-## 6. Grafica e adattamento agli schermi
+Nella sezione dedicata all'intelligenza artificiale, la rete neurale viene disegnata dinamicamente in SVG. Il codice definisce quattro strati con 3, 5, 5 e 2 nodi, calcola le coordinate e genera le linee che collegano ogni strato a quello successivo.
 
-Il file `style.css` definisce l'aspetto visivo del sito.
+## 6. Grafica e adattamento ai dispositivi
 
-In particolare gestisce:
+Il file `style.css` definisce:
 
-- palette di colori e sfondi delle sezioni;
-- caratteri e dimensioni del testo;
-- larghezza massima dei contenuti;
-- spaziature e disposizione degli elementi;
-- forme decorative tra una sezione e l'altra;
-- comportamento del layout sui diversi schermi;
-- effetti di scorrimento e animazioni.
+- palette e colori specifici per le sezioni;
+- caratteri, dimensioni e gerarchie dei testi;
+- larghezza massima e spaziatura dei contenuti;
+- griglie e componenti per schemi, esempi e schede;
+- onde decorative tra le sezioni;
+- indicatori di navigazione e profondità;
+- stati di hover e focus;
+- media query per adattare il layout agli schermi più piccoli;
+- rispetto della preferenza `prefers-reduced-motion` per lo scorrimento animato.
 
-Sono utilizzate anche regole CSS per adattare la presentazione alle dimensioni del dispositivo e per rispettare, dove previsto, la preferenza dell'utente per la riduzione delle animazioni.
+Sono inoltre considerate le safe area dei dispositivi tramite le variabili CSS legate a `env(safe-area-inset-*)`.
 
 ## 7. Avvio in locale
 
-Per visualizzare il progetto sul proprio computer:
+Non è necessario installare nulla.
 
-1. Scaricare il repository da GitHub oppure clonarlo con Git.
+1. Scaricare o clonare la repository.
 2. Aprire la cartella del progetto.
 3. Aprire `index.html` con un browser aggiornato.
 
-È possibile anche aprire la cartella con Visual Studio Code e utilizzare l'estensione Live Server.
+Per lo sviluppo è possibile aprire la cartella in Visual Studio Code e utilizzare Live Server. Non è necessario avviare un backend.
 
-Non è richiesto un server backend: il sito funziona interamente nel browser.
+## 8. Pubblicazione con GitHub Pages
 
-## 8. Pubblicazione online con GitHub Pages
+Il sito è composto da file statici e può quindi essere pubblicato con GitHub Pages.
 
-GitHub Pages permette di pubblicare gratuitamente questo progetto perché è composto da file statici.
+La configurazione del repository utilizza:
+- sorgente: **Deploy from a branch**;
+- branch: `main`;
+- cartella: `/(root)`.
 
-Procedura:
+Il file `index.html` deve rimanere nella cartella principale, insieme a `style.css` e `script.js`. Dopo un push su `main`, GitHub Actions avvia il processo di build e deployment. La versione pubblicata può richiedere alcuni minuti per aggiornarsi.
 
-1. Aprire il repository GitHub.
-2. Selezionare **Settings**.
-3. Aprire la voce **Pages** nel menu laterale.
-4. In **Build and deployment**, scegliere **Deploy from a branch**.
-5. Selezionare il branch `main`.
-6. Selezionare la cartella `/(root)`.
-7. Premere **Save** e attendere il completamento della pubblicazione.
+Indirizzo pubblico: https://lorand245.github.io/LLM_ED-CIVICA/
 
-L'indirizzo del sito sarà:
+## 9. Versionamento e collaborazione
 
-https://lorand245.github.io/LLM_ED-CIVICA/
+Il progetto è gestito con Git e GitHub. Durante lo sviluppo il lavoro è stato organizzato in branch dedicati alle diverse parti, successivamente integrati nel branch principale tramite merge. Il branch `main` contiene la versione di riferimento del progetto.
 
-Perché la pubblicazione funzioni, il file iniziale deve rimanere nella cartella principale del repository e chiamarsi `index.html`. Le modifiche successive caricate su `main` verranno pubblicate automaticamente.
-
-## 9. Possibili sviluppi futuri
-
-Il progetto può essere ampliato in futuro con:
-
-- ulteriori esempi pratici sull'utilizzo degli LLM;
-- nuove animazioni e schemi interattivi;
-- approfondimenti sulle applicazioni dell'intelligenza artificiale;
-- una sezione con fonti e materiali di approfondimento;
-- miglioramenti ulteriori all'accessibilità e alla navigazione.
+L'utilizzo di Git permette di mantenere la cronologia delle modifiche, separare le attività e integrare il lavoro prima della pubblicazione.
 
 ## 10. Autori
 
@@ -163,42 +151,3 @@ Il progetto può essere ampliato in futuro con:
 Classe **5Bi**
 
 Progetto realizzato per Educazione civica.
-
-
-## 11. Organizzazione del lavoro e utilizzo di Git
-
-Lo sviluppo è stato organizzato utilizzando Git e GitHub, così da suddividere le attività, lavorare su parti diverse del progetto e integrare successivamente le modifiche nel branch principale.
-
-### 11.1 Gestione dei branch
-
-Durante lo sviluppo sono stati utilizzati i seguenti branch:
-
-- `main`: contiene la versione principale e completa del sito.
-- `feature/struttura-html-css`: dedicato allo sviluppo della struttura delle pagine e alla loro presentazione grafica.
-- `feature/interazioni-javascript`: dedicato alle funzionalità interattive realizzate con JavaScript.
-- `docs/istruzioni-progetto`: dedicato alla documentazione e alle istruzioni del progetto.
-
-Il lavoro è stato organizzato creando branch separati per le diverse attività. Una volta completate le modifiche, i branch sono stati integrati nel branch `main` tramite operazioni di merge. In questo modo la versione principale ha raccolto il lavoro svolto nelle diverse parti del progetto. Anche gli aggiornamenti successivi alla documentazione sono stati registrati con commit su `main`.
-
-### 11.2 Suddivisione delle attività tra i componenti del gruppo
-
-Il lavoro è stato suddiviso in modo equilibrato, con una partecipazione di entrambi i componenti alle fasi di progettazione, sviluppo e verifica.
-
-| Componente | Attività principali |
-|---|---|
-| **Androni Lorenzo** | Progettazione della struttura dei contenuti; sviluppo e organizzazione delle sezioni HTML; contributo alla definizione dello stile grafico; verifica della struttura e dei collegamenti tra le sezioni; partecipazione all'integrazione dei branch e al controllo finale. |
-| **Ceresoli Ettore** | Ricerca e organizzazione dei contenuti sugli argomenti trattati; sviluppo degli stili CSS e della disposizione degli elementi; realizzazione e verifica delle interazioni JavaScript; contributo alla documentazione; partecipazione all'integrazione dei branch e al controllo finale. |
-
-La suddivisione rappresenta una ripartizione equilibrata del lavoro: entrambi hanno partecipato alle decisioni progettuali, allo sviluppo e alla verifica del risultato, confrontandosi durante le diverse fasi.
-
-### 11.3 Vantaggi del metodo di lavoro
-
-L'utilizzo dei branch ha permesso di:
-
-- separare le attività e mantenere più ordinato il repository;
-- sviluppare funzionalità diverse senza modificare continuamente il branch principale;
-- integrare le modifiche completate attraverso i merge;
-- mantenere una cronologia delle modifiche grazie ai commit;
-- collaborare in modo più organizzato e controllare il risultato prima della pubblicazione.
-
-Al termine dello sviluppo, la versione aggiornata del progetto è stata mantenuta su `main` e pubblicata tramite GitHub Pages.
